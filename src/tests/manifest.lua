@@ -147,8 +147,6 @@ return {
     "identification/getscriptname.lua",
     "identification/identifyexecutor.lua",
 
-    "input/virtualinputmanager.lua",
-
     "instances/cloneref.lua",
     "instances/compareinstances.lua",
     "instances/getchildren.lua",
