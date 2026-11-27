@@ -38,6 +38,18 @@ All results are displayed directly in the executor console, providing a straight
 
 *Features are planned and subject to change during development.*
 
+## Compare
+
+UNC, sUNC, eUNC, debUNC and Myriad side by side.
+
+| Benchmark | Number of Checks | Strengths | Weak Points |
+|---|---:|---|---|
+| UNC | 83 | Original compatibility standard | Limited test coverage |
+| sUNC | 86 | Extended compatibility testing | — |
+| eUNC | 193 | Extensive behavioral testing, configurable tests | — |
+| debUNC | 214 | — | — |
+| Myriad | — | — | — |
+
 ## Test Results
 
 eUNC uses three primary result indicators:
