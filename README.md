@@ -129,7 +129,7 @@ eID: XXXX-XXXX-XXXX-X
 
 ## Development
 
-eUNC is currently under development. Test coverage, scoring, and implementation details may change as the project evolves.Our planned functions checks is 193 but right now we have 39.
+eUNC is still in development. Please expect bugs and issues. Found a bug? Report it in our [Discord](https://discord.gg/w9kQk4GEcK)
 
 ## License
 
