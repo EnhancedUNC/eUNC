@@ -1,4 +1,4 @@
-<p align="center">
+8<p align="center">
   <img src="https://raw.githubusercontent.com/EnhancedUNC/eUNC/main/assets/banner_notxt.png" alt="eUNC-Banner" width="600">
 </p>
 
@@ -80,6 +80,8 @@ Planned testing categories include:
 - Executor Identification
 
 ## Example Output
+
+You can check out Executor's Results in [Results](https://github.com/EnhancedUNC/Results)
 
 ```text
    ________  ________   _______   _______ 
