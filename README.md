@@ -130,7 +130,7 @@ eID: XXXX-XXXX-XXXX-X
 ## Try it out
 
 use this script in this snippet:
-(Default script: No UI)
+### Default script: No UI
 ```lua
 getgenv().eUNCDebug = {
     ["printindividualresults"] = true,
@@ -145,7 +145,7 @@ getgenv().eUNCDebug = {
 loadstring(game:HttpGet("https://raw.githubusercontent.com/EnhancedUNC/eUNC/main/src/main.lua"
 ))()
 ```
-(New Script: With UI Configs.)
+### New Script: With UI Configs
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/EnhancedUNC/eUNC/refs/heads/main/eUNCMain.lua")()
 ```
