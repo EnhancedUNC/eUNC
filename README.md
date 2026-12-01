@@ -147,7 +147,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/EnhancedUNC/eUNC/main
 ```
 ### New Script: With UI Configs
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/EnhancedUNC/eUNC/refs/heads/main/eUNCMain.lua")()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/EnhancedUNC/eUNC/refs/heads/main/eUNCMain.lua"))()
 ```
 
 ## Development
