@@ -4,7 +4,7 @@
 
 <p align="center">
   <br>
-  <strong>Enhanced UNC Benchmark</strong>
+  <strong>Enhanced Unified Naming Conventions</strong>
   <br>
   <em>No spoof, just proof.</em>
 </p>
