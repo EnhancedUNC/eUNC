@@ -4,8 +4,8 @@ local PREFIX = "[eUNC]"
 local SEPARATOR = "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 
 local STATUS = {
-    pass = { label = "PASSED", symbol = "✅" },
-    not_passed = { label = "FAILED", symbol = "❌" },
+    pass = { label = "PASS", symbol = "✅" },
+    not_passed = { label = "NOT PASSED", symbol = "❌" },
     unknown = { label = "UNKNOWN", symbol = "⏺️" },
     skipped = { label = "SKIPPED", symbol = "🔳" }
 }
@@ -24,9 +24,12 @@ local function formatNumber(value, format)
 end
 
 function Results.printBanner()
-    printLine("  ________  ________   _______   _______")
+    printLine("  ________  ________   ______   ______")
     printLine(" /        \\/    /   \\//   /   \\//       \\")
     printLine("/         /         //        //        /")
+    printLine("/        _/        //         /       --/")
+    printLine("\\_________/\\_______//\\__\\_____/\\________/")
+
     printLine("Enhanced UNC Benchmark")
     printLine("No spoof, just proof.")
     printLine(SEPARATOR)
@@ -51,19 +54,18 @@ function Results.printTest(result, settings)
 
     local status = getStatus(result.status)
     local name = tostring(result.name or "Unnamed test")
-    -- Called once by Runner.onResult for each completed test.
-    -- Keep the console output minimal and print each result immediately.
-    print(string.format("%s %s", status.symbol, name))
+    local category = result.category
+
+    if category and category ~= "" then
+        printLine(string.format("%s %s (%s)", status.symbol, name, tostring(category)))
+    else
+        printLine(string.format("%s %s", status.symbol, name))
+    end
 
     if settings.printsubtests == true then
         for _, subtest in ipairs(result.subtests or {}) do
             local subtestStatus = getStatus(subtest.status)
-            printLine(string.format(
-                "  %s %s %s",
-                subtestStatus.symbol,
-                subtestStatus.label,
-                tostring(subtest.name or "Unnamed subtest")
-            ))
+            printLine(string.format("  %s %s", subtestStatus.symbol, tostring(subtest.name or "Unnamed subtest")))
 
             if settings.printsubtestdetails == true and subtest.detail ~= nil then
                 printLine("    ↳ " .. tostring(subtest.detail))
