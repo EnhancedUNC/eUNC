@@ -47,8 +47,8 @@ UNC, sUNC, eUNC, debUNC and Myriad side by side.
 | UNC | 83 | Original compatibility standard | Limited test coverage |
 | sUNC | 86 | Extended compatibility testing | — |
 | eUNC | 193 | Extensive behavioral testing, configurable tests | — |
-| debUNC | 214 | — | — |
-| Myriad | — | — | — |
+| debUNC | 214 | Portable execution | Easily spoofed via public hooks |
+| Myriad | 140 | Controlled game-environment accuracy | Limited to API compliance and sandbox vulnerabilities |
 
 ## Test Results
 
@@ -121,8 +121,6 @@ You can check out Executor's Results in [Results](https://github.com/EnhancedUNC
 📄 Score: %Percentage%
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-eID: XXXX-XXXX-XXXX-X
 ```
 
 *Example output only. Values are illustrative.*
@@ -150,13 +148,23 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/EnhancedUNC/eUNC/main
 loadstring(game:HttpGet("https://raw.githubusercontent.com/EnhancedUNC/eUNC/refs/heads/main/eUNCMain.lua"))()
 ```
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=enhancedunc%2Feunc&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=enhancedunc/eunc&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=enhancedunc/eunc&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=enhancedunc/eunc&type=date&legend=top-left" />
+ </picture>
+</a>
+
 ## Development
 
 eUNC is still in development. Please expect bugs and issues. Found a bug? Report it in our [Discord](https://discord.gg/w9kQk4GEcK)
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [GPL-3.0](LICENSE).
 
 ---
 
