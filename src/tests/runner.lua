@@ -73,7 +73,7 @@ function Runner.run(tests, settings)
             ))
         end
 
-        local delay = tonumber(settings.delaybetweentests) or 0
+        local delay = tonumber(settings.delaybetweentests) or 0.1
 
         if delay > 0
             and task
