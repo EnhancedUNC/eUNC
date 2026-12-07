@@ -28,7 +28,7 @@ function Results.printBanner()
     printLine("  /        \\/    /   \\//   /   \\//       \\")
     printLine(" /         /         //        //        /")
     printLine("/        _/        //         /       --/")
-    printLine("\________/\\_______//\\__/_____/\\________/")
+    printLine("\\________/\\_______//\\__/_____/\\________/")
 
     printLine("Enhanced UNC Benchmark")
     printLine("No spoof, just proof.")
