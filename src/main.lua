@@ -403,8 +403,6 @@ local function start()
 
         if CONFIG.printindividualresults ~= false then
             Results.printTest(result, {
-                completed = partialReport.total,
-                total = #tests,
                 printsubtests = CONFIG.printsubtests,
                 printsubtestdetails = CONFIG.printsubtestdetails,
                 printtestdetails = CONFIG.printtestdetails
