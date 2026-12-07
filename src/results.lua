@@ -24,9 +24,12 @@ local function formatNumber(value, format)
 end
 
 function Results.printBanner()
-    printLine("  ________  ________   _______   _______")
-    printLine(" /        \\/    /   \\//   /   \\//       \\")
-    printLine("/         /         //        //        /")
+    printLine("   ________  ________   _______   _______")
+    printLine("  /        \\/    /   \\//   /   \\//       \\")
+    printLine(" /         /         //        //        /")
+    printLine("/        _/        //         /       --/")
+    printLine("\________/\\_______//\\__/_____/\\________/")
+
     printLine("Enhanced UNC Benchmark")
     printLine("No spoof, just proof.")
     printLine(SEPARATOR)
@@ -62,7 +65,12 @@ function Results.printTest(result, settings)
     if settings.printsubtests == true then
         for _, subtest in ipairs(result.subtests or {}) do
             local subtestStatus = getStatus(subtest.status)
-            printLine(string.format("  %s %s", subtestStatus.symbol, tostring(subtest.name or "Unnamed subtest")))
+
+            printLine(string.format(
+                "  %s %s",
+                subtestStatus.symbol,
+                tostring(subtest.name or "Unnamed subtest")
+            ))
 
             if settings.printsubtestdetails == true and subtest.detail ~= nil then
                 printLine("    ↳ " .. tostring(subtest.detail))
@@ -95,11 +103,14 @@ function Results.printReport(report)
     printLine("Score: " .. string.format("%.2f%%", tonumber(report.score) or 0))
 
     local categories = report.categories
+
     if type(categories) == "table" then
         local names = {}
+
         for name in pairs(categories) do
             names[#names + 1] = name
         end
+
         table.sort(names)
 
         if #names > 0 then
@@ -108,6 +119,7 @@ function Results.printReport(report)
 
             for _, name in ipairs(names) do
                 local category = categories[name]
+
                 if type(category) == "table" then
                     printLine(string.format(
                         "%s: %s/%s passed (%.2f%%)",
@@ -122,8 +134,10 @@ function Results.printReport(report)
     end
 
     local totals = report.subtestTotals
+
     if type(totals) == "table" and (tonumber(totals.total) or 0) > 0 then
         printLine(SEPARATOR)
+
         printLine(string.format(
             "Subtests: %s | Passed: %s | Failed: %s | Unknown: %s | Skipped: %s",
             formatNumber(totals.total),
