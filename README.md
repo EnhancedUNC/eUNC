@@ -44,9 +44,9 @@ UNC, sUNC, eUNC, debUNC and Myriad side by side.
 
 | Benchmark | Number of Checks | Strengths | Weak Points |
 |---|---:|---|---|
-| UNC | 83 | Original compatibility standard | Limited test coverage |
-| sUNC | 86 | Extended compatibility testing | — |
-| _eUNC_ | 193 | Extensive behavioral testing, configurable tests | — |
+| UNC | 83 | Original compatibility standard | Limited test coverage. |
+| sUNC | 86 | Extended compatibility testing | Narrower check scope than newer forks. |
+| _eUNC_ | 193 | Extensive behavioral testing, configurable tests | Low adoption and benchmark fatigue. |
 | debUNC | 214 | Portable execution | Easily spoofed via public hooks |
 | Myriad | 140 | Controlled game-environment accuracy | Limited to API compliance and sandbox vulnerabilities |
 
