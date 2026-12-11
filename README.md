@@ -20,7 +20,7 @@
 
 ## About
 
-**eUNC (Enhanced UNC)** is a lightweight and an open-source Roblox executor capability benchmark designed to test, verify, and report executor functionality.
+**eUNC (Enhanced UNC)** is a lightweight and an open-source Roblox executor capability benchmark designed to test, verify, and report executor functionality. 
 
 Rather than simply checking whether an API exists, eUNC aims to verify whether individual functions behave as expected through dedicated functional tests.
 
