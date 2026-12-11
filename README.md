@@ -1,4 +1,4 @@
-<p align="center">
+⁸<p align="center">
   <img src="https://raw.githubusercontent.com/EnhancedUNC/eUNC/main/assets/banner_notxt.png" alt="eUNC-Banner" width="600">
 </p>
 
@@ -46,7 +46,7 @@ UNC, sUNC, eUNC, debUNC and Myriad side by side.
 |---|---:|---|---|
 | UNC | 83 | Original compatibility standard | Limited test coverage |
 | sUNC | 86 | Extended compatibility testing | — |
-| eUNC | 193 | Extensive behavioral testing, configurable tests | — |
+| _eUNC_ | 193 | Extensive behavioral testing, configurable tests | — |
 | debUNC | 214 | Portable execution | Easily spoofed via public hooks |
 | Myriad | 140 | Controlled game-environment accuracy | Limited to API compliance and sandbox vulnerabilities |
 
